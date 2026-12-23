@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="240" viewBox="0 0 840 240"><defs>
+  <linearGradient id="feathers" x1="0" y1="0" x2=".65" y2="1">
+    <stop stop-color="#ffffff"/><stop offset=".54" stop-color="#fffaf1"/><stop offset="1" stop-color="#c1dbd4"/>
+  </linearGradient>
+  <linearGradient id="bill" x1="0" y1="0" x2="1" y2=".8">
+    <stop stop-color="#ffed81"/><stop offset="1" stop-color="#ffa844"/>
+  </linearGradient>
+  <g id="tern" stroke="#0b2340" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M163 213 Q150 204 92 226L45 264Q82 267 126 247L85 288Q130 271 157 253Z" fill="#e2efdf"/>
+    <path d="M125 241Q100 257 83 263M126 257Q115 267 107 271" fill="none" stroke="#90c7bc" stroke-width="4"/>
+    <path d="M155 235Q174 222 228 222Q228 253 185 274L166 284Q150 290 153 276L166 250L153 262Q147 270 144 265Q141 257 155 235Z" fill="#7bbdb0"/>
+    <path d="M96 231Q116 205 159 201Q188 203 212 184Q233 160 254 158Q286 157 293 183Q294 195 286 209Q274 231 235 244Q150 273 96 231Z" fill="url(#feathers)"/>
+    <path d="M97 231Q134 239 155 237Q198 255 255 229Q221 257 165 253Q124 252 97 231Z" stroke="none" fill="#73c6ad"/>
+    <path d="M100 231Q129 230 147 238" stroke="#346078" stroke-width="4" fill="none"/>
+    <path d="M169 231Q133 217 102 185Q68 146 60 89Q58 73 66 80Q91 102 113 121Q142 132 149 167Q163 191 191 202Q196 219 169 231Z" fill="url(#feathers)"/>
+    <path d="M67 81Q90 101 112 120Q123 127 130 139Q114 134 103 146Q82 122 67 81Z" stroke="none" fill="#0b2340"/>
+    <path d="M105 151Q132 184 161 195M117 173Q133 196 157 207M125 196Q143 213 159 219" fill="none" stroke="#77bfb1" stroke-width="4"/>
+    <path d="M216 180Q236 155 254 158Q281 156 292 179Q282 181 278 190Q256 176 233 185Q224 189 214 188Z" fill="#10223b" stroke="none"/>
+    <path d="M230 171Q244 161 259 164Q270 163 277 170" fill="none" stroke="#285b72" stroke-width="3"/>
+    <path d="M286 181Q302 179 334 175Q325 190 287 205Q289 195 286 181Z" fill="url(#bill)" stroke-width="6"/>
+    <path d="M290 195Q306 191 316 185" fill="none" stroke="#ce703c" stroke-width="2.9"/>
+    <ellipse cx="263" cy="191" rx="8.4" ry="9.4" fill="#0b2340" stroke="none"/>
+    <circle cx="265.5" cy="188" r="2.6" fill="#ffffff" stroke="none"/>
+    <ellipse cx="266" cy="209" rx="9" ry="4.5" fill="#ffac89" stroke="none" transform="rotate(-15 266 209)"/>
+    <path d="M242 226Q250 229 259 223" fill="none" stroke="#0b2340" stroke-width="3"/>
+  </g>
+  <path id="star" d="M0 -1C.12 -.42 .4 -.12 1 0C.4 .12 .12 .4 0 1C-.12 .4 -.4 .12 -1 0C-.4 -.12 -.12 -.42 0 -1Z"/>
+</defs>
+  <use xlink:href="#tern" transform="translate(5 0) scale(.79)"/>
+  <use xlink:href="#star" transform="translate(278 127) scale(18)" fill="#ffcc5f" opacity="1"/><use xlink:href="#star" transform="translate(278 127) scale(11)" fill="#fff4bc" opacity="1"/>
+  <g fill="none" stroke="#0b2340" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><path d="M2 72V8H30Q50 8 50 28Q50 47 29 47H12" transform="translate(328 58) scale(1.16)"/><path d="M5 9H29M17 9V72M5 72H29" transform="translate(401.64 58) scale(1.16)"/><path d="M2 72V8H30Q50 8 50 28Q50 47 29 47H12" transform="translate(454.4 58) scale(1.16)"/><path d="M1 9H55M28 9V72" transform="translate(528.04 58) scale(1.16)"/><path d="M45 9H5V72H46M6 40H36" transform="translate(609.8 58) scale(1.16)"/><path d="M3 72V8H30Q51 8 51 27Q51 46 29 46H12M28 46L52 72" transform="translate(683.4399999999999 58) scale(1.16)"/><path d="M4 72V9L49 72V9" transform="translate(762.8799999999999 58) scale(1.16)"/></g>
+  <g fill="none" stroke="#136b69" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><path d="M50 19Q42 8 30 8Q5 8 5 40Q5 72 30 72Q47 71 52 59V43H31" transform="translate(328 168) scale(0.43)"/><path d="M4 72L29 8H32L57 72M14 50H46" transform="translate(364.65999999999997 168) scale(0.43)"/><path d="M4 72V9L31 44L58 9V72" transform="translate(402.17999999999995 168) scale(0.43)"/><path d="M45 9H5V72H46M6 40H36" transform="translate(440.98999999999995 168) scale(0.43)"/><path d="M49 17Q39 7 25 8Q8 8 6 23Q4 35 28 41Q51 47 50 59Q49 74 27 72Q12 71 3 62" transform="translate(474.2099999999999 168) scale(0.43)"/></g>
+  <use xlink:href="#star" transform="translate(537 185) scale(10)" fill="#df8b25" opacity="1"/>
+</svg>
